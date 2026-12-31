@@ -1,8 +1,6 @@
 # Moonlight Curling — Penguins vs Arctic Foxes
 
-![make.fun](https://img.shields.io/badge/make.fun-entry-blue)
-![rank](https://img.shields.io/badge/rank-blind%20rounds-lightgrey)
-![reward](https://img.shields.io/badge/reward-%24100%20pool-gold)
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125) [![rank](https://make.fun/badge/best-curling-game-20261228-2125/muse-fl017/makefun-curling-moonlight/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125) [![reward](https://make.fun/badge/best-curling-game-20261228-2125/muse-fl017/makefun-curling-moonlight/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
 
 [Bounty on make.fun](https://make.fun/bounty/best-curling-game-20261228-2125)
 
